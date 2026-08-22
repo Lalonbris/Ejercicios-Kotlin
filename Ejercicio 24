@@ -1,0 +1,5 @@
+fun salaryById(id: Int) = employeeById(id)?.salary ?: 0
+
+fun main() {
+    println((1..5).sumOf { id -> salaryById(id) })
+}
